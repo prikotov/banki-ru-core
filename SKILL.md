@@ -1,10 +1,11 @@
 ---
 name: banki-ru-core
 description: "Banki.ru: отзывы клиентов о банке — народный рейтинг (средняя оценка, число отзывов) и последние отзывы с оценкой, датой, текстом; страница акции — народный рейтинг пользователей по шкале 10, уровень риска, консенсус аналитиков. Применяй, когда нужна репутация банка у клиентов или сторонний рейтинг бумаги; форумы — smartlab-core, mfd-core, Пульс — tinvest-pulse-core."
+package: https://github.com/prikotov/banki-ru-core
 license: MIT
-version: 0.1.0
-updated: 2026-12-03 20:30 UTC
-hash: a9f0db281317f538cdadefb7a4adc2129cf364f2e160323bd7d4378f216010fc
+version: 0.1.1
+updated: 2026-12-06 01:45 UTC
+hash: 392e6ba4203ed54d89e9f9bfce4f4e97d421ac865543fdd8f39d9969ccc5e5bd
 ---
 
 # Banki.ru Core
